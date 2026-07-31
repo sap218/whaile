@@ -2,7 +2,7 @@
 
 App for UK shore Observations. See the app [here](https://whaile.streamlit.app/). Read the post [here](https://sap218.uk/posts/whaile/).
 
-![screenshot of the app](data/App.PNG "Screenshot of the App")
+![screenshot of the app](App.PNG "Screenshot of the App")
 
 ## App
 
